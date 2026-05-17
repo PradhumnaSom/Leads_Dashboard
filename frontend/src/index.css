@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg-main: #eef2ff;
+  --bg-accent: #ecfccb;
+  --panel: #ffffffcc;
+  --text-main: #0f172a;
+  --text-subtle: #475569;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg-main: #020617;
+  --bg-accent: #0f172a;
+  --panel: #0b1220dd;
+  --text-main: #e2e8f0;
+  --text-subtle: #94a3b8;
+}
+
+body {
+  @apply min-h-screen antialiased;
+  font-family: "Manrope", system-ui, sans-serif;
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at 10% 20%, var(--bg-accent), transparent 40%),
+    radial-gradient(circle at 80% 0%, #bfdbfe, transparent 35%), var(--bg-main);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 420ms ease-out both;
+}
+
+.dark body {
+  background:
+    radial-gradient(circle at 15% 15%, #1e293b, transparent 40%),
+    radial-gradient(circle at 80% 5%, #164e63, transparent 35%), var(--bg-main);
+}
