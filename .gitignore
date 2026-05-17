@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.DS_Store
+frontend/node_modules
+backend/node_modules
+frontend/dist
+backend/dist
+*.tsbuildinfo
+.vitest-localstorage
+.vitest-localstorage-shm
+.vitest-localstorage-wal
